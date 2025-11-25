@@ -1,0 +1,11 @@
+{
+  "service": {
+    "name": "zookeeper",
+    "tags": ["zookeeper"],
+    "port": 2181,
+    "check": {
+      "tcp": "zookeeper:2181",
+      "interval": "10s"
+    }
+  }
+}

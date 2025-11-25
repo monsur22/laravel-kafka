@@ -1,0 +1,11 @@
+{
+  "service": {
+    "name": "mysql",
+    "tags": ["database"],
+    "port": 3306,
+    "check": {
+      "tcp": "mysql:3306",
+      "interval": "10s"
+    }
+  }
+}

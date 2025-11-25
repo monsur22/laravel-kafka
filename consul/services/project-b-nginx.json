@@ -1,0 +1,11 @@
+{
+  "service": {
+    "name": "project-b-nginx",
+    "tags": ["project-b"],
+    "port": 80,
+    "check": {
+      "http": "http://project-b-nginx:80",
+      "interval": "10s"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "service": {
+    "name": "kafka",
+    "tags": ["kafka"],
+    "port": 9092,
+    "check": {
+      "tcp": "kafka:9092",
+      "interval": "10s"
+    }
+  }
+}

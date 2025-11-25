@@ -1,0 +1,11 @@
+{
+  "service": {
+    "name": "kafka-ui",
+    "tags": ["kafka-ui"],
+    "port": 8080,
+    "check": {
+      "http": "http://kafka-ui:8080",
+      "interval": "10s"
+    }
+  }
+}

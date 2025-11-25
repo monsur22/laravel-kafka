@@ -1,0 +1,11 @@
+{
+  "service": {
+    "name": "phpmyadmin",
+    "tags": ["admin"],
+    "port": 80,
+    "check": {
+      "http": "http://phpmyadmin:80",
+      "interval": "10s"
+    }
+  }
+}

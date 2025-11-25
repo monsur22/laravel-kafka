@@ -1,0 +1,11 @@
+{
+  "service": {
+    "name": "project-a-php",
+    "tags": ["project-a"],
+    "port": 9000,
+    "check": {
+      "tcp": "project-a-php:9000",
+      "interval": "10s"
+    }
+  }
+}
